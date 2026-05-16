@@ -1,0 +1,230 @@
+/* Dictionary Panel Styles */
+dict-plugin-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--material-sidepane, #f5f5f5);
+}
+
+dict-plugin-panel linkset {
+  display: none;
+}
+
+.dict-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Search Bar */
+.dict-search-bar {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  gap: 6px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.dict-search-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.dict-search-input:focus {
+  border-color: #4a90d9;
+  box-shadow: 0 0 0 2px rgba(74, 144, 217, 0.15);
+}
+
+.dict-search-btn {
+  padding: 6px 14px;
+  background: #4a90d9;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dict-search-btn:hover {
+  background: #357abd;
+}
+
+.dict-search-btn:active {
+  background: #2a5f9e;
+}
+
+/* Result Area */
+.dict-result-area {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 50px;
+}
+
+/* Loading / Error / No Result */
+.dict-loading,
+.dict-error,
+.dict-no-result {
+  text-align: center;
+  padding: 40px 16px;
+  color: #999;
+  font-size: 14px;
+}
+
+.dict-error {
+  color: #d32f2f;
+}
+
+/* Section Title */
+.dict-section-title {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Result Item (for partial/reverse matches) */
+.dict-result-item {
+  display: block;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  background: #fff;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.dict-result-item:hover {
+  border-color: #bbb;
+  background: #f5f5f5;
+}
+
+/* Match level indicators */
+.dict-result-item.match-high {
+  border-left: 3px solid #4a90d9;
+}
+
+.dict-result-item.match-mid {
+  border-left: 3px solid #90b4d9;
+}
+
+.dict-result-item.match-low {
+  border-left: 3px solid #ccc;
+}
+
+.dict-word {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.dict-pos {
+  font-size: 11px;
+  color: #888;
+  font-style: italic;
+}
+
+/* Highlight for matched query text */
+.dict-highlight {
+  background: #fff3b0;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+/* Gloss (English definition) - blue tint */
+.dict-gloss {
+  font-size: 12px;
+  color: #2c5282;
+  margin-top: 2px;
+}
+
+/* Chinese definition - green tint */
+.dict-zh {
+  font-size: 12px;
+  color: #276749;
+  margin-top: 2px;
+}
+
+/* Full Entry Display */
+.dict-entry {
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+}
+
+.dict-entry-header {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #4a90d9;
+}
+
+.dict-entry-word {
+  font-size: 18px;
+  font-weight: 700;
+  color: #222;
+}
+
+.dict-pronunciation {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.dict-label {
+  font-size: 11px;
+  color: #999;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.dict-definitions {
+  margin-bottom: 8px;
+}
+
+/* English definition - blue left border */
+.dict-definition {
+  font-size: 13px;
+  color: #2c5282;
+  padding: 2px 0;
+  padding-left: 8px;
+  border-left: 3px solid #63b3ed;
+  margin-bottom: 2px;
+}
+
+/* Chinese definition - green left border */
+.dict-zh-section {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}
+
+.dict-zh-section .dict-definition {
+  color: #276749;
+  border-left-color: #68d391;
+}
+
+.dict-extra {
+  font-size: 13px;
+  color: #6b46c1;
+  margin-top: 4px;
+  padding: 4px 0;
+}
+
+.dict-region {
+  font-size: 11px;
+  color: #999;
+}

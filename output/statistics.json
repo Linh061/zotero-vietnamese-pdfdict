@@ -1,0 +1,12 @@
+{
+  "total_entries": 61450,
+  "with_pronunciation": 27955,
+  "with_han_nom": 9656,
+  "with_han_viet": 76,
+  "with_etymology": 24057,
+  "with_zh_gloss": 26009,
+  "sources": {
+    "kaikki-vi": 43994,
+    "vi2zh": 26013
+  }
+}

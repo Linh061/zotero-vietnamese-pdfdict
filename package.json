@@ -1,0 +1,41 @@
+{
+  "name": "zotero-vietnamese-pdfdict",
+  "version": "1.0.0",
+  "description": "Vietnamese PDF Dictionary & Translation for Zotero. Support Google Translate and offline Vietnamese dictionary with pronunciation, Han-Nom, and Chinese definitions.",
+  "config": {
+    "addonName": "Vietnamese PDF Dictionary",
+    "addonID": "zoterovipdfdict@euclpts.com",
+    "addonRef": "zoterovipdfdict",
+    "prefsPrefix": "extensions.zotero.ZoteroViPDFDict",
+    "addonInstance": "ViPDFDict"
+  },
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "zotero-plugin serve",
+    "build": "tsc --noEmit && zotero-plugin build",
+    "release": "zotero-plugin release",
+    "lint": "prettier --write . && eslint . --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Linh061/zotero-vietnamese-pdfdict.git"
+  },
+  "homepage": "https://github.com/Linh061/zotero-vietnamese-pdfdict",
+  "author": "Linh061",
+  "license": "AGPL-3.0-or-later",
+  "dependencies": {
+    "franc": "^6.2.0",
+    "iso639-js": "^1.1.3",
+    "zotero-plugin-toolkit": "^5.1.0-beta.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^22.16.5",
+    "eslint": "^9.39.1",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.48.1",
+    "zotero-plugin-scaffold": "^0.8.2",
+    "zotero-types": "^4.1.0-beta.3"
+  }
+}

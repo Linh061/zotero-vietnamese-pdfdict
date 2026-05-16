@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<!DOCTYPE window>
+<window
+  xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+  xmlns:html="http://www.w3.org/1999/xhtml"
+>
+  <html:link
+    rel="localization"
+    href="zoterovipdfdict-preferences.ftl"
+  />
+  <script src="chrome://zoterovipdfdict/content/scripts/zoterovipdfdict.js" />
+
+  <groupbox>
+    <caption>
+      <label data-l10n-id="prefs-dictionary" />
+    </caption>
+    <vbox>
+      <hbox align="center">
+        <label data-l10n-id="prefs-dictMaxCandidates" />
+        <textbox
+          id="zoterovipdfdict-dictMaxCandidates"
+          preference="extensions.zotero.ZoteroViPDFDict.dictMaxCandidates"
+          type="number"
+          min="1"
+          max="20"
+        />
+      </hbox>
+    </vbox>
+  </groupbox>
+
+  <groupbox>
+    <caption>
+      <label data-l10n-id="prefs-display" />
+    </caption>
+    <vbox>
+      <hbox align="center">
+        <label data-l10n-id="prefs-fontSize" />
+        <textbox
+          id="zoterovipdfdict-fontSize"
+          preference="extensions.zotero.ZoteroViPDFDict.fontSize"
+          type="number"
+          min="8"
+          max="48"
+        />
+      </hbox>
+      <hbox align="center">
+        <label data-l10n-id="prefs-lineHeight" />
+        <textbox
+          id="zoterovipdfdict-lineHeight"
+          preference="extensions.zotero.ZoteroViPDFDict.lineHeight"
+          type="number"
+          min="1"
+          max="3"
+          step="0.1"
+        />
+      </hbox>
+    </vbox>
+  </groupbox>
+</window>

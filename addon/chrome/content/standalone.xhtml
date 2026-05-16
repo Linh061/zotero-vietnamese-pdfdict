@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!DOCTYPE window>
+<window
+  xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+  xmlns:html="http://www.w3.org/1999/xhtml"
+  id="zoterovipdfdict-standalone"
+  title="Vietnamese PDF Dictionary"
+  width="400"
+  height="600"
+  persist="width height screenX screenY"
+>
+  <html:link
+    rel="localization"
+    href="zoterovipdfdict-standalone.ftl"
+  />
+  <html:link
+    rel="stylesheet"
+    href="chrome://zoterovipdfdict/content/styles/standalone.css"
+  />
+  <script src="chrome://zotero/content/customElements.js" />
+  <script src="chrome://zoterovipdfdict/content/scripts/customElements.js" />
+  <script src="chrome://zoterovipdfdict/content/scripts/zoterovipdfdict.js" />
+
+  <dict-plugin-panel />
+</window>
